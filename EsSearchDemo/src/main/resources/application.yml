@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: es-search-demo
+
+# 无安全模式 ES 配置
+es:
+  host: http://localhost:9200
+
+logging:
+  level:
+    root: info
+    co.elastic.clients: warn

@@ -1,0 +1,19 @@
+server:
+  port: 9002
+spring:
+  application:
+    name: yx-store
+  datasource:
+    url: jdbc:mysql://localhost:3306/yx_store_db?useSSL=false&serverTimezone=UTC
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: your_password
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${NACOS_ADDR:127.0.0.1:8848}
+      config:
+        server-addr: ${NACOS_ADDR:127.0.0.1:8848}
+        file-extension: yaml
+  profiles:
+    active: prd
